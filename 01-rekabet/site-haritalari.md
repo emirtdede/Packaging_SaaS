@@ -1,0 +1,260 @@
+# V2 keşfedilmiş URL haritaları
+
+Public, INDEX_ONLY, SHELL, REDIRECT ayrımı korunur. Bu toplam site haritası değildir. Locale ve alias ayrı URL sayılır, ayrı ekran olmak zorunda değil.
+
+## DCT
+- [DCT-001 Türkçe ana sayfa](https://www.diecuttemplates.com/tr) · PUBLIC
+- [DCT-002 İngilizce ana sayfa](https://www.diecuttemplates.com/) · PUBLIC
+- [DCT-003 Bıçak izi kataloğu](https://www.diecuttemplates.com/dielines) · PUBLIC
+- [DCT-004 Ambalaj şablonları](https://www.diecuttemplates.com/packaging-templates) · PUBLIC
+- [DCT-005 Bıçak izi demosu](https://www.diecuttemplates.com/demo) · PUBLIC
+- [DCT-006 3D mockup](https://www.diecuttemplates.com/3d-mockups) · PUBLIC
+- [DCT-007 Yerleştirme](https://www.diecuttemplates.com/nesting-imposition) · PUBLIC
+- [DCT-008 Maliyet hesaplayıcı](https://www.diecuttemplates.com/manufacturing-cost-calculator/new/get) · PUBLIC
+- [DCT-009 API tanıtımı](https://www.diecuttemplates.com/dielines-api) · PUBLIC
+- [DCT-010 API belgeleri](https://www.diecuttemplates.com/dielines-api/doc) · PUBLIC
+- [DCT-011 API docs alternatif](https://www.diecuttemplates.com/docs) · PUBLIC
+- [DCT-012 Ölçü API](https://www.diecuttemplates.com/dieline-dimensions-api) · PUBLIC
+- [DCT-013 Dış ölçüler](https://www.diecuttemplates.com/dieline-bounding-boxes) · PUBLIC
+- [DCT-014 Illustrator eklentisi](https://www.diecuttemplates.com/tools/adobe-illustrator-plug-in) · PUBLIC
+- [DCT-015 Eklenti manuel kurulum](https://www.diecuttemplates.com/tools/adobe-illustrator-plug-in-manual-installation) · PUBLIC
+- [DCT-016 Fiyatlar](https://www.diecuttemplates.com/pricing) · PUBLIC
+- [DCT-017 EUR fiyatlar](https://www.diecuttemplates.com/pricing/eur) · PUBLIC
+- [DCT-018 Deneme fiyatları](https://www.diecuttemplates.com/pricing/try) · PUBLIC
+- [DCT-019 Yardım merkezi](https://www.diecuttemplates.com/help) · PUBLIC
+- [DCT-020 Başlangıç rehberleri](https://www.diecuttemplates.com/help/getting-started) · PUBLIC
+- [DCT-021 İlk kullanım](https://www.diecuttemplates.com/help/getting-started/getting-started-with-die-cut-templates) · PUBLIC
+- [DCT-022 Illustrator yardım](https://www.diecuttemplates.com/help/illustrator) · PUBLIC
+- [DCT-023 Nesting yardım](https://www.diecuttemplates.com/help/nesting) · PUBLIC
+- [DCT-024 3D yardım](https://www.diecuttemplates.com/help/three-d) · PUBLIC
+- [DCT-025 Üretim yardım](https://www.diecuttemplates.com/help/production) · PUBLIC
+- [DCT-026 Ambalaj yardım](https://www.diecuttemplates.com/help/packaging) · PUBLIC
+- [DCT-027 Türkçe SSS](https://www.diecuttemplates.com/faqs/tr) · PUBLIC
+- [DCT-028 İngilizce SSS](https://www.diecuttemplates.com/faqs/en) · PUBLIC
+- [DCT-029 Hakkında](https://www.diecuttemplates.com/about-us) · PUBLIC
+- [DCT-030 İletişim](https://www.diecuttemplates.com/contact_us) · PUBLIC
+- [DCT-031 Blog](https://www.diecuttemplates.com/blog) · PUBLIC
+- [DCT-032 Koşullar](https://www.diecuttemplates.com/terms) · PUBLIC
+- [DCT-033 Gizlilik](https://www.diecuttemplates.com/privacy) · PUBLIC
+- [DCT-034 Kullanıcılar URL](https://www.diecuttemplates.com/users) · PUBLIC
+- [DCT-035 Giriş](https://www.diecuttemplates.com/users/sign_in) · PUBLIC
+- [DCT-036 BECF 10803](https://www.diecuttemplates.com/dielines/109431/tuck-end-boxes-becf-10803) · PUBLIC
+- [DCT-037 BECF 20301](https://www.diecuttemplates.com/dielines/46651/tuck-end-boxes-becf-20301) · PUBLIC
+- [DCT-038 3D örnek derin bağlantı](https://www.diecuttemplates.com/3d/62858/separators-becf-11f08) · REDIRECT
+- [DCT-039 Karton kategorisi](https://www.diecuttemplates.com/kartonlar) · PUBLIC
+- [DCT-040 Karton / Gıda kutuları](https://www.diecuttemplates.com/kartonlar/gida-kutulari) · PUBLIC
+- [DCT-041 Karton / İlaç tipi kutular](https://www.diecuttemplates.com/kartonlar/ilac-tipi-kutular) · PUBLIC
+- [DCT-042 Karton / Dip kilit](https://www.diecuttemplates.com/kartonlar/dip-kilit-kutular) · PUBLIC
+- [DCT-043 Karton / Otomatik dip](https://www.diecuttemplates.com/kartonlar/dip-kilit-yapistirmali-kutular) · PUBLIC
+- [DCT-044 Karton / Tepsi](https://www.diecuttemplates.com/kartonlar/tava-tipi-kutular) · PUBLIC
+- [DCT-045 Karton / Gömlek kutuları](https://www.diecuttemplates.com/kartonlar/gomlek-kutulari) · PUBLIC
+- [DCT-046 Karton / Çokgen](https://www.diecuttemplates.com/kartonlar/cokgen-kutular) · PUBLIC
+- [DCT-047 Karton / Standart](https://www.diecuttemplates.com/kartonlar/standart-kutular) · PUBLIC
+- [DCT-048 Karton / Özel](https://www.diecuttemplates.com/kartonlar/ozel-kutular) · PUBLIC
+- [DCT-049 Karton / Açılı](https://www.diecuttemplates.com/kartonlar/acili-kutular) · PUBLIC
+- [DCT-050 Karton / Çanta](https://www.diecuttemplates.com/kartonlar/karton-cantalar) · PUBLIC
+- [DCT-051 Karton / Zarf](https://www.diecuttemplates.com/kartonlar/zarflar) · PUBLIC
+- [DCT-052 Karton / Etiket](https://www.diecuttemplates.com/kartonlar/etiketler) · PUBLIC
+- [DCT-053 Karton / Dosya](https://www.diecuttemplates.com/kartonlar/dosyalar) · PUBLIC
+- [DCT-054 Karton / Seperatör](https://www.diecuttemplates.com/kartonlar/seperatorler) · PUBLIC
+- [DCT-055 Karton / Sargı etiket](https://www.diecuttemplates.com/kartonlar/sargi-etiketler) · PUBLIC
+- [DCT-056 Oluklu kategorisi](https://www.diecuttemplates.com/oluklu-mukavvalar) · PUBLIC
+- [DCT-057 Oluklu / Tepsi](https://www.diecuttemplates.com/oluklu-mukavvalar/tava-tipi-kutular) · PUBLIC
+- [DCT-058 Oluklu / İlaç tipi](https://www.diecuttemplates.com/oluklu-mukavvalar/ilac-tipi-kutular) · PUBLIC
+- [DCT-059 Oluklu / Dip kilit](https://www.diecuttemplates.com/oluklu-mukavvalar/dip-kilit-kutular) · PUBLIC
+- [DCT-060 Oluklu / Otomatik dip](https://www.diecuttemplates.com/oluklu-mukavvalar/dip-kilit-yapistirmali-kutular) · PUBLIC
+- [DCT-061 Oluklu / Standart](https://www.diecuttemplates.com/oluklu-mukavvalar/standart-kutular) · PUBLIC
+- [DCT-062 Oluklu / Özel](https://www.diecuttemplates.com/oluklu-mukavvalar/ozel-kutular) · PUBLIC
+- [DCT-063 Oluklu / Seperatör](https://www.diecuttemplates.com/oluklu-mukavvalar/seperatorler) · PUBLIC
+- [DCT-064 Sert mukavva kategorisi](https://www.diecuttemplates.com/sert-mukavvalar) · PUBLIC
+- [DCT-065 Sert mukavva / Kaplamalı kutu](https://www.diecuttemplates.com/sert-mukavvalar/mukavva-taslamali-kutular) · PUBLIC
+- [DCT-066 Sert mukavva / Menteşeli kapak](https://www.diecuttemplates.com/sert-mukavvalar/sargi-kapak-kutular) · PUBLIC
+- [DCT-067 Sert mukavva / Klasör](https://www.diecuttemplates.com/sert-mukavvalar/klasorler) · PUBLIC
+- [DCT-068 Sert mukavva / Kartela](https://www.diecuttemplates.com/sert-mukavvalar/kartelalar) · PUBLIC
+- [DCT-069 Sert mukavva / Sergileme](https://www.diecuttemplates.com/sert-mukavvalar/sergileme-materyalleri) · PUBLIC
+- [DCT-070 Kayıt](https://www.diecuttemplates.com/users/sign_up) · PUBLIC
+- [DCT-071 Parola unutuldu](https://www.diecuttemplates.com/users/password/new) · PUBLIC
+- [DCT-072 API kimlik doğrulama](https://www.diecuttemplates.com/docs/api/authentication) · PUBLIC
+- [DCT-073 API fiyat ve kota](https://www.diecuttemplates.com/docs/api/api_pricing) · PUBLIC
+- [DCT-074 API model grupları](https://www.diecuttemplates.com/docs/api/resources/dieline-template-groups) · PUBLIC
+- [DCT-075 API model şeması](https://www.diecuttemplates.com/docs/api/resources/dieline-templates) · PUBLIC
+- [DCT-076 API çizim üretimi](https://www.diecuttemplates.com/docs/api/resources/dielines) · PUBLIC
+- [DCT-077 API çizim geçmişi](https://www.diecuttemplates.com/docs/api/resources/dielines-list) · PUBLIC
+- [DCT-078 API kredi kaydı](https://www.diecuttemplates.com/docs/api/resources/credits) · PUBLIC
+- [DCT-079 API mockup oluşturma](https://www.diecuttemplates.com/docs/api/resources/3d-mockups) · PUBLIC
+- [DCT-080 API mockup güncelleme](https://www.diecuttemplates.com/docs/api/resources/3d-mockups-put) · PUBLIC
+- [DCT-081 API mockup listeleme](https://www.diecuttemplates.com/docs/api/resources/3d-mockups-get-list) · PUBLIC
+- [DCT-082 API mockup silme](https://www.diecuttemplates.com/docs/api/resources/3d-mockups-delete) · PUBLIC
+- [DCT-083 API nesting şablonları](https://www.diecuttemplates.com/docs/api/resources/nesting-templates) · PUBLIC
+- [DCT-084 API yerleşim verimlilikleri](https://www.diecuttemplates.com/docs/api/resources/nesting-template-efficiencies) · PUBLIC
+- [DCT-085 API yerleşim üretme](https://www.diecuttemplates.com/docs/api/resources/nestings) · PUBLIC
+- [DCT-086 API model nesnesi](https://www.diecuttemplates.com/docs/api/objects/dieline-template) · PUBLIC
+- [DCT-087 API varyant bağlantısı nesnesi](https://www.diecuttemplates.com/docs/api/objects/dieline-template-link) · PUBLIC
+- [DCT-088 API değişken nesnesi](https://www.diecuttemplates.com/docs/api/objects/dieline-template_variable) · PUBLIC
+- [DCT-089 API grup nesnesi](https://www.diecuttemplates.com/docs/api/objects/dieline-template-group) · PUBLIC
+- [DCT-090 API grup liste nesnesi](https://www.diecuttemplates.com/docs/api/objects/dieline-template-group-list) · PUBLIC
+- [DCT-091 API çizim liste nesnesi](https://www.diecuttemplates.com/docs/api/objects/dieline_list) · PUBLIC
+- [DCT-092 API çizim nesnesi](https://www.diecuttemplates.com/docs/api/objects/dieline) · PUBLIC
+- [DCT-093 API kredi nesnesi](https://www.diecuttemplates.com/docs/api/objects/credits) · PUBLIC
+- [DCT-094 API mockup nesnesi](https://www.diecuttemplates.com/docs/api/objects/3d_mockup) · PUBLIC
+- [DCT-095 API mockup liste nesnesi](https://www.diecuttemplates.com/docs/api/objects/3d_mockup_list) · PUBLIC
+- [DCT-096 API nesting liste nesnesi](https://www.diecuttemplates.com/docs/api/objects/nesting_template_list) · PUBLIC
+- [DCT-097 API nesting şablon nesnesi](https://www.diecuttemplates.com/docs/api/objects/nesting_template) · PUBLIC
+- [DCT-098 API nesting nesnesi](https://www.diecuttemplates.com/docs/api/objects/nesting) · PUBLIC
+- [DCT-099 Nesting adım adım](https://www.diecuttemplates.com/help/nesting/how-nesting-and-imposition-works) · PUBLIC
+- [DCT-100 Mockup oluşturma render ve paylaşım](https://www.diecuttemplates.com/help/three-d/create-render-and-share-a-3d-mockup) · PUBLIC
+- [DCT-101 Kesim çizgisi renk rehberi](https://www.diecuttemplates.com/blog/line-colors-in-dielines-explained) · PUBLIC
+- [DCT-102 Artwork başlangıç çizimi](https://www.diecuttemplates.com/blog/how-to-prepare-artwork) · PUBLIC
+- [DCT-103 DXF ile artwork hazırlama](https://www.diecuttemplates.com/blog/how-to-prepare-artwork-dxf) · PUBLIC
+- [DCT-104 PDF ile artwork hazırlama](https://www.diecuttemplates.com/blog/how-to-prepare-artwork-pdf) · PUBLIC
+- [DCT-105 Google Sheets ölçü API rehberi](https://www.diecuttemplates.com/blog/dimensions-api-google-sheets) · PUBLIC
+- [DCT-106 Fiyat için düz çizim ölçüsü](https://www.diecuttemplates.com/blog/dieline-dimensions-api-how-to-get-flat-size-for-pricing) · INDEX_ONLY
+- [DCT-107 Illustrator panel iş akışı](https://www.diecuttemplates.com/blog/dielines-and-3d-mockups-inside-adobe-illustrator) · PUBLIC
+- [DCT-108 API ile şablon keşfi](https://www.diecuttemplates.com/blog/dielines-api-how-to-discover-templates) · PUBLIC
+- [DCT-109 API ile çizim ve mockup oluşturma](https://www.diecuttemplates.com/blog/dielines-api-how-to-create-custom-dielines-and-3d-mockups) · PUBLIC
+- [DCT-110 DXF Illustrator import rehberi](https://www.diecuttemplates.com/blog/how-to-import-dxf-into-adobe-illustrator) · PUBLIC
+
+## PD
+- [PD-001 Türkçe ana sayfa](https://packdroid.com/tr) · PUBLIC
+- [PD-002 İngilizce ana sayfa](https://packdroid.com/) · PUBLIC
+- [PD-003 Model kataloğu](https://packdroid.com/tr/templates) · PUBLIC
+- [PD-004 FEFCO](https://packdroid.com/tr/templates/fefco) · PUBLIC
+- [PD-005 ECMA](https://packdroid.com/tr/templates/ecma) · PUBLIC
+- [PD-006 Sert kutu](https://packdroid.com/tr/templates/rigid-box) · PUBLIC
+- [PD-007 Çantalar](https://packdroid.com/tr/templates/bags) · PUBLIC
+- [PD-008 Özgün modeller](https://packdroid.com/tr/templates/originals) · PUBLIC
+- [PD-009 Özgün modeller EN](https://packdroid.com/templates/originals) · PUBLIC
+- [PD-010 FEFCO 0201 detay](https://packdroid.com/tr/templates/e-ticaret-kargo-kutusu-amerikan-kilit-rsc-fefco-0201) · PUBLIC
+- [PD-011 ECMA kozmetik detay](https://packdroid.com/tr/templates/kozmetik-kutusu-duz-gecmeli-ecma-a20-20-01-01) · PUBLIC
+- [PD-012 Anonim editör](https://packdroid.com/tr/preview) · PUBLIC
+- [PD-013 ECMA önizleme](https://packdroid.com/tr/preview?template=ECMA+A20.20.03.01) · PUBLIC
+- [PD-014 Giriş](https://packdroid.com/tr/sign-in) · PUBLIC
+- [PD-015 Kayıt](https://packdroid.com/tr/sign-up) · PUBLIC
+- [PD-016 Parola sıfırlama isteği](https://packdroid.com/tr/forgot-password) · PUBLIC
+- [PD-017 Fiyatlar](https://packdroid.com/tr/pricing) · PUBLIC
+- [PD-018 Geliştirici API](https://packdroid.com/tr/developers) · PUBLIC
+- [PD-019 Hakkında](https://packdroid.com/tr/about) · PUBLIC
+- [PD-020 Hakkında EN](https://packdroid.com/about) · PUBLIC
+- [PD-021 İletişim](https://packdroid.com/tr/contact) · PUBLIC
+- [PD-022 Blog](https://packdroid.com/tr/blog) · PUBLIC
+- [PD-023 E-ticaret ambalajı](https://packdroid.com/tr/blog/ecommerce-packaging-with-packdroid) · PUBLIC
+- [PD-024 Haberler](https://packdroid.com/tr/news) · PUBLIC
+- [PD-025 Rehberler](https://packdroid.com/tr/guides) · PUBLIC
+- [PD-026 Bıçak izi nedir](https://packdroid.com/tr/guides/ambalaj-bicak-izi-nedir) · PUBLIC
+- [PD-027 Kesim ve kırım](https://packdroid.com/tr/guides/kesim-ve-kirim-cizgileri) · PUBLIC
+- [PD-028 Gizlilik](https://packdroid.com/tr/privacy) · PUBLIC
+- [PD-029 Koşullar](https://packdroid.com/tr/terms) · PUBLIC
+- [PD-030 Koşullar EN](https://packdroid.com/terms) · PUBLIC
+- [PD-031 İade/iptal](https://packdroid.com/tr/refunds) · PUBLIC
+- [PD-032 Çerez](https://packdroid.com/tr/cookies) · PUBLIC
+- [PD-033 Ön bilgilendirme](https://packdroid.com/tr/on-bilgilendirme) · PUBLIC
+- [PD-034 FEFCO seçim rehberi](https://packdroid.com/tr/blog/which-fefco-box-style-do-you-need) · PUBLIC
+- [PD-035 Bıçak izi nasıl oluşturulur](https://packdroid.com/tr/blog/how-to-create-a-box-dieline) · PUBLIC
+- [PD-036 Format rehberi](https://packdroid.com/tr/blog/svg-vs-pdf-vs-dxf-dieline-format) · PUBLIC
+- [PD-037 ECMA kodları](https://packdroid.com/tr/guides/ecma-kodlari) · PUBLIC
+- [PD-038 FEFCO kodları](https://packdroid.com/tr/guides/fefco-kodlari) · PUBLIC
+- [PD-039 Profil](https://packdroid.com/tr/profile) · REDIRECT
+- [PD-040 PD-BC03](https://packdroid.com/tr/templates/miknatisli-hediye-kutusu-kitap-tipi-sert-mukavva-pd-bc03) · PUBLIC
+- [PD-041 FEFCO 0426](https://packdroid.com/tr/templates/e-ticaret-kilitli-kutu-kendinden-kilitli-menteseli-kapakli-fefco-0426) · PUBLIC
+- [PD-042 ECMA A20.20.01.03](https://packdroid.com/tr/templates/ilac-kutusu-ters-gecmeli-ecma-a20-20-01-03) · PUBLIC
+- [PD-043 PD-DR04](https://packdroid.com/tr/templates/cikolata-ve-sekerleme-kutusu-kaplamali-cekmeceli-sert-mukavva-pd-dr04) · PUBLIC
+- [PD-044 ECMA B15.06.82.50](https://packdroid.com/tr/templates/cikolata-ve-sekerleme-kutusu-kancali-kilitli-tepsi-dilli-kapakli-ecma-b15-06-82-50) · PUBLIC
+- [PD-045 PD-TL01](https://packdroid.com/tr/templates/luks-hediye-kutusu-teleskop-kapakli-sert-mukavva-pd-tl01) · PUBLIC
+- [PD-046 PD-GB01](https://packdroid.com/tr/templates/kese-kagidi-kare-tabanli-pd-gb01) · PUBLIC
+- [PD-047 FEFCO 0426 Pizza](https://packdroid.com/tr/templates/pizza-kutusu-oluklu-mukavva-kendinden-kilitli-fefco-0426-pizza) · PUBLIC
+- [PD-048 Developer API EN](https://packdroid.com/developers) · PUBLIC
+- [PD-049 Sürüm haberleri EN](https://packdroid.com/news) · PUBLIC
+- [PD-050 Abonelik EN](https://packdroid.com/pricing) · PUBLIC
+- [PD-051 Teknik rehberler EN](https://packdroid.com/guides) · PUBLIC
+- [PD-052 Kutu ölçme rehberi](https://packdroid.com/guides/how-to-measure-box-dimensions) · PUBLIC
+- [PD-053 Katalog EN](https://packdroid.com/templates) · PUBLIC
+- [PD-054 Mailer ailesi](https://packdroid.com/dielines/mailer-box-dieline) · PUBLIC
+- [PD-055 Kilitli taban ailesi](https://packdroid.com/dielines/auto-lock-bottom-box-dieline) · PUBLIC
+- [PD-056 Pizza ailesi](https://packdroid.com/dielines/pizza-box-dieline) · PUBLIC
+- [PD-057 İspanyolca ana sayfa](https://packdroid.com/es) · PUBLIC
+- [PD-058 Editör turu giriş](https://packdroid.com/preview?tour=1) · PUBLIC
+- [PD-059 ECMA A60 açık üst otomatik dip](https://packdroid.com/templates/retail-product-box-open-top-auto-lock-base-ecma-a60-01-01-00) · PUBLIC
+- [PD-060 ECMA A60 kod alias](https://packdroid.com/templates/ecma_a60_01_01_00) · REDIRECT
+- [PD-061 ECMA A55 bağlı toz kapağı](https://packdroid.com/templates/retail-product-box-webbed-dust-flap-tuck-top-snap-lock-base-ecma-a55-99-01-03) · PUBLIC
+- [PD-062 Format rehberi EN](https://packdroid.com/blog/svg-vs-pdf-vs-dxf-dieline-format) · PUBLIC
+
+## PAC
+- [PAC-001 Ana sayfa](https://www.pacdora.com/) · PUBLIC
+- [PAC-002 Mockup kataloğu](https://www.pacdora.com/mockups) · PUBLIC
+- [PAC-003 Bıçak izi kataloğu](https://www.pacdora.com/dielines) · PUBLIC
+- [PAC-004 AI tasarım canvas](https://www.pacdora.com/ai-design) · SHELL
+- [PAC-005 3D sahne oluşturucu](https://www.pacdora.com/3d-creator) · PUBLIC
+- [PAC-006 Araç dizini](https://www.pacdora.com/tools) · PUBLIC
+- [PAC-007 Araç dizini varyantı](https://www.pacdora.com/tools/tools) · PUBLIC
+- [PAC-008 Mockup oluşturucu](https://www.pacdora.com/tools/mockup-generator) · PUBLIC
+- [PAC-009 Bıçak izi oluşturucu](https://www.pacdora.com/tools/dieline-generator) · PUBLIC
+- [PAC-010 AI arka plan](https://www.pacdora.com/tools/ai-background-generator) · PUBLIC
+- [PAC-011 Şablon editörü tanıtımı](https://www.pacdora.com/tools/template-editor) · PUBLIC
+- [PAC-012 Mockup hazırlama](https://www.pacdora.com/tools/creating-a-mockup) · PUBLIC
+- [PAC-013 Artwork mockup](https://www.pacdora.com/tools/artwork-mockup) · PUBLIC
+- [PAC-014 Mockup world](https://www.pacdora.com/3d-mockup-world) · PUBLIC
+- [PAC-015 Fiyatlar](https://www.pacdora.com/pricing) · PUBLIC
+- [PAC-016 Hakkında](https://www.pacdora.com/about-us) · PUBLIC
+- [PAC-017 İletişim](https://www.pacdora.com/contact-us) · PUBLIC
+- [PAC-018 Gizlilik](https://www.pacdora.com/html/policy/en-US/privacy-policy.html) · PUBLIC
+- [PAC-019 Illustrator eklentisi](https://www.pacdora.com/enterprise/pacdora-plugin) · PUBLIC
+- [PAC-020 Artboard Studio alternatifi](https://www.pacdora.com/resource/free-artboard-studio) · PUBLIC
+- [PAC-021 Mockup tasarım kaynağı](https://www.pacdora.com/resource/mockup-design) · PUBLIC
+- [PAC-022 Display ambalaj kaynağı](https://www.pacdora.com/resource/display-packaging) · PUBLIC
+- [PAC-023 Kutu mockup](https://www.pacdora.com/mockups/box-mockups) · PUBLIC
+- [PAC-024 Tişört mockup](https://www.pacdora.com/mockups/t-shirts-mockups) · PUBLIC
+- [PAC-025 Poşet ve sachet mockup](https://www.pacdora.com/mockups/pouch-and-sachet-and-bag--mockups) · PUBLIC
+- [PAC-026 Kitap mockup](https://www.pacdora.com/mockups/book-mockups) · PUBLIC
+- [PAC-027 Şişe mockup](https://www.pacdora.com/mockups/bottle-mockups) · PUBLIC
+- [PAC-028 Teneke ve kavanoz mockup](https://www.pacdora.com/mockups/can-and-jar-mockups) · PUBLIC
+- [PAC-029 Tüp mockup](https://www.pacdora.com/mockups/tube-mockups) · PUBLIC
+- [PAC-030 Kap, bardak, kâse mockup](https://www.pacdora.com/mockups/container-cup-bowl-mockups) · PUBLIC
+- [PAC-031 Gıda ambalajı mockup](https://www.pacdora.com/mockups/food-packaging-mockups) · PUBLIC
+- [PAC-032 iPhone mockup](https://www.pacdora.com/mockups/iphone-mockups) · PUBLIC
+- [PAC-033 Kupa mockup](https://www.pacdora.com/mockups/mug-mockup) · PUBLIC
+- [PAC-034 Dergi mockup](https://www.pacdora.com/mockups/magazine-mockup) · PUBLIC
+- [PAC-035 Kapüşonlu mockup](https://www.pacdora.com/mockups/hoodies-mockups) · PUBLIC
+- [PAC-036 Su şişesi mockup](https://www.pacdora.com/mockups/water-bottle-mockup) · PUBLIC
+- [PAC-037 Hediye kutusu mockup](https://www.pacdora.com/mockups/gift-box-mockups) · PUBLIC
+- [PAC-038 Kâğıt çanta mockup](https://www.pacdora.com/mockups/paper-bag-mockups) · PUBLIC
+- [PAC-039 Pizza mockup](https://www.pacdora.com/mockups/pizza-packaging-mockups) · PUBLIC
+- [PAC-040 Takviye şişesi mockup](https://www.pacdora.com/mockups/medicine-bottle-mockups) · PUBLIC
+- [PAC-041 Mailer mockup](https://www.pacdora.com/mockups/mailer-box-mockup) · PUBLIC
+- [PAC-042 Plastik şişe mockup](https://www.pacdora.com/mockups/plastic-bottle-mockups) · PUBLIC
+- [PAC-043 Ürün kutusu mockup](https://www.pacdora.com/mockups/product-box-mockup) · PUBLIC
+- [PAC-044 Saplı kutu mockup](https://www.pacdora.com/mockups/box-with-handle-mockups) · PUBLIC
+- [PAC-045 Diğer mockup](https://www.pacdora.com/mockups/other-mockups) · PUBLIC
+- [PAC-046 Katlanır kutu bıçak izi](https://www.pacdora.com/dielines/folding-box-dielines) · PUBLIC
+- [PAC-047 Geçmeli kutu bıçak izi](https://www.pacdora.com/dielines/tuck-end-box-dielines) · PUBLIC
+- [PAC-048 Kâğıt çanta bıçak izi](https://www.pacdora.com/dielines/paper-bag-dielines) · PUBLIC
+- [PAC-049 Kapaklı kutu bıçak izi](https://www.pacdora.com/dielines/box-with-lid-dielines) · PUBLIC
+- [PAC-050 Sergileme kutusu bıçak izi](https://www.pacdora.com/dielines/display-box-dielines) · PUBLIC
+- [PAC-051 Tepsi bıçak izi](https://www.pacdora.com/dielines/tray-box-dielines) · PUBLIC
+- [PAC-052 Sert kutu bıçak izi](https://www.pacdora.com/dielines/rigid-box-dielines) · PUBLIC
+- [PAC-053 Zarf bıçak izi](https://www.pacdora.com/dielines/envelope-dielines) · PUBLIC
+- [PAC-054 Kullanım şartları](https://www.pacdora.com/html/policy/en-US/terms-use.html) · PUBLIC
+- [PAC-055 AI packaging design](https://www.pacdora.com/tools/ai-inspired-packaging-design) · PUBLIC
+- [PAC-056 Harici dieline yükleme beta](https://www.pacdora.com/dieline-to-3d-mockup) · PUBLIC
+- [PAC-057 Harici çizim katlama tanıtımı](https://www.pacdora.com/tools/dieline-to-3d-mockup) · PUBLIC
+- [PAC-058 AI ürün mockup](https://www.pacdora.com/tools/ai-product-mockup-generator) · PUBLIC
+- [PAC-059 AI yapısal ambalaj](https://www.pacdora.com/tools/ai-structural-packaging-design) · PUBLIC
+- [PAC-060 3D ambalaj aracı](https://www.pacdora.com/tools/3d-packaging) · PUBLIC
+- [PAC-061 Ambalaj tasarım aracı](https://www.pacdora.com/tools/packaging-designer) · PUBLIC
+- [PAC-062 3D kutu şablonları](https://www.pacdora.com/tools/3d-box-template) · PUBLIC
+- [PAC-063 Sürpriz kutu tasarımı](https://www.pacdora.com/tools/custom-blind-boxes) · PUBLIC
+- [PAC-064 3D creator araç rotası](https://www.pacdora.com/tools/3d-creator) · PUBLIC
+- [PAC-065 AI kutu ambalaj](https://www.pacdora.com/tools/ai-box-packaging-design) · INDEX_ONLY
+- [PAC-066 AI elektronik ambalaj](https://www.pacdora.com/tools/ai-electronics-packaging-design) · INDEX_ONLY
+- [PAC-067 AI şeker ambalaj](https://www.pacdora.com/tools/ai-candy-packaging-design) · INDEX_ONLY
+- [PAC-068 AI içecek ambalaj](https://www.pacdora.com/tools/ai-beverage-packaging-design) · INDEX_ONLY
+- [PAC-069 AI cilt bakımı ambalaj](https://www.pacdora.com/tools/ai-skincare-packaging-design) · INDEX_ONLY
+- [PAC-070 Ürün teşhir mockup](https://www.pacdora.com/tools/product-display-mockup) · INDEX_ONLY
+- [PAC-071 Teşhir standı mockup](https://www.pacdora.com/tools/display-stand-mockup) · INDEX_ONLY
+- [PAC-072 Oluklu ambalaj](https://www.pacdora.com/tools/corrugated-packaging) · INDEX_ONLY
+- [PAC-073 Üçgen kutu mockup](https://www.pacdora.com/tools/triangle-box-mockup) · INDEX_ONLY
+- [PAC-074 Mr Mockup kaynak sayfası](https://www.pacdora.com/resource/free-mrmockup) · INDEX_ONLY
+- [PAC-075 Bendito mockup sayfası](https://www.pacdora.com/3d-bendito-mockup) · INDEX_ONLY
+- [PAC-076 Pacdora plugin geliştirici dokümanı](https://apidoc.pacdora.com/) · INDEX_ONLY
+- [PAC-077 Render teknolojisi açıklaması](https://www.pacdora.com/introduction-to-pacdora-3d-rendering-technology) · PUBLIC
+- [PAC-078 QR kod üretici tanıtımı](https://www.pacdora.com/tools/qrcode-generator) · PUBLIC
+- [PAC-079 UPC-A barkod üretici](https://www.pacdora.com/tools/barcode-generator_upc-a) · PUBLIC

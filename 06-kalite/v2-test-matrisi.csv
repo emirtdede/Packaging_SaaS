@@ -1,0 +1,24 @@
+﻿id,task,area,setup,expected,status
+T-041,F22,Variant mapping,Change variant with shared dimension and removed flap,Preserve only compatible values; dropped fields shown; undo restores revision,NOT_RUN_DESIGN_ONLY
+T-042,F22,Measure world coordinates,"100mm edge at 50%, 200%, DPR 2 and inch display",Same canonical 100mm; 3.937007874in display rounding,NOT_RUN_DESIGN_ONLY
+T-043,F22,Stale measurement,Delete referenced arc through variant change,"Measurement stale, no automatic radius or technical export",NOT_RUN_DESIGN_ONLY
+T-044,F23,Catalog alias,Old code and old localized slug,One canonical target; no redirect loop; leading zero intact,NOT_RUN_DESIGN_ONLY
+T-045,F23,Tour accessibility,"Keyboard only, skip, reduced motion, restart",Focus restored; complete state persists; no automatic canvas motion reduced mode,NOT_RUN_DESIGN_ONLY
+T-046,F25,SVG sanitization,"script, event handler, external URL, DTD, foreignObject",Reject without execution or network; no raw SVG DOM,NOT_RUN_DESIGN_ONLY
+T-047,F25,DXF unit calibration,INSUNITS missing; 1 inch calibration,User confirmation before mm mapping; 25.4mm exact,NOT_RUN_DESIGN_ONLY
+T-048,F25,Layer mapping,Same color conflicting semantic roles; unknown stroke,Blocking issue and explicit map; original unchanged,NOT_RUN_DESIGN_ONLY
+T-049,F25,Planar topology,100×50 rectangle with crease at x=50,"Two faces, one hinge, total area 5000mm²; no dangling cut",NOT_RUN_DESIGN_ONLY
+T-050,F25,Resource abuse,1M segments and malformed curve,Bounded reject; job lease released; no tenant starvation,NOT_RUN_DESIGN_ONLY
+T-051,F26,Hinge direction,"Two panels 90° about x=50, reverse sign","Fixed root; child positions mirrored by sign only, not whole canvas",NOT_RUN_DESIGN_ONLY
+T-052,F26,Invalid fold,"Disconnected or cyclic graph, collision",Report issue; no fabricated closure or production-ready flag,NOT_RUN_DESIGN_ONLY
+T-053,F26,Import state race,Re-run analysis while old worker pending,Old attempt discarded; stale PATCH 409; one revision commit,NOT_RUN_DESIGN_ONLY
+T-054,F23,RTL and Turkish locale,"Arabic RTL UI, Turkish decimal input 12,5",Drawing axes unchanged; canonical 12.5mm; labels not mirrored,NOT_RUN_DESIGN_ONLY
+T-055,F24,Last credit concurrency,Two independent jobs reserve last quota,Exactly one reservation; no negative balance,NOT_RUN_DESIGN_ONLY
+T-056,F24,Format dedupe,Same geometry SVG/PDF under both policy variants,"Unique geometry policy 1 unit, per file policy 2; tenant scoped",NOT_RUN_DESIGN_ONLY
+T-057,F24,Cancel timeout late artifact,Cancel reserved job then worker late success,No unauthorized download; reconcile; no double credit,NOT_RUN_DESIGN_ONLY
+T-058,F24,Trial UTC and plan renewal,"At expiry and UTC period boundary, out-of-order event",Policy exact boundary and no duplicate grant,NOT_RUN_DESIGN_ONLY
+T-059,F24,API limit/key revoke,"Concurrent requests, 429, revoked key",Retry-After and bounded concurrency; revoked access denied,NOT_RUN_DESIGN_ONLY
+T-060,F26,Import permission,Try resize or production export from preview-only project,Server rejects capability; UI explains; original file private,NOT_RUN_DESIGN_ONLY
+T-061,F27,AI schema validation,AI proposes non-existent model or invalid size,No geometry creation; user correction; no arbitrary code,NOT_RUN_DESIGN_ONLY
+T-062,F27,AI privacy,Free plan asset and generation share,Private by default; explicit opt-in only; signed URLs expire,NOT_RUN_DESIGN_ONLY
+T-063,F27,SEO registry,"Unpublished tool, unavailable capability, query facets",No sitemap entries or misleading CTA; canonical proper,NOT_RUN_DESIGN_ONLY

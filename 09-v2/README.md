@@ -1,0 +1,84 @@
+# V2 — Derinleştirilmiş inceleme ve uygulama ekleri
+
+Bu klasör V1'in yerine tek başına kullanılmaz; bu ZIP tüm V1 içeriğini ve güncellemeleri birlikte taşır. Yeni kayıtların kaynak adresleri, durumları ve bağımsız sayfa belgeleri `01-rekabet/url-envanteri.csv` içindedir. `bulgu-ve-karar-matrisi.csv` gözlem ile mühendislik önerisini ayırır. API ve fiyat sayfasındaki iddialar canlı çağrı/ödeme kanıtı değildir. V2 tarihli ekler ilgili V1 kararlarını ayrıntılandırır; çelişki olursa `karar-ve-celiskiler.md` esas alınır.
+
+Okuma sırası: karar-ve-celiskiler → DCT/PD/PAC derin analiz → mimari V2 ekleri → yeni sayfa belgeleri → görevler → V2 testleri. Önce F00; yeni özellikler mevcut çekirdek bitmeden paralel kodlanmaz. V2 yeni kapsamının tamamı kullanıcı onayına açık öneridir.
+
+- [DCT-072](../01-rekabet/DCT/sayfalar/DCT-072-api-kimlik-dogrulama.md) — API kimlik doğrulama
+- [DCT-073](../01-rekabet/DCT/sayfalar/DCT-073-api-fiyat-ve-kota.md) — API fiyat ve kota
+- [DCT-074](../01-rekabet/DCT/sayfalar/DCT-074-api-model-gruplari.md) — API model grupları
+- [DCT-075](../01-rekabet/DCT/sayfalar/DCT-075-api-model-semasi.md) — API model şeması
+- [DCT-076](../01-rekabet/DCT/sayfalar/DCT-076-api-cizim-uretimi.md) — API çizim üretimi
+- [DCT-077](../01-rekabet/DCT/sayfalar/DCT-077-api-cizim-gecmisi.md) — API çizim geçmişi
+- [DCT-078](../01-rekabet/DCT/sayfalar/DCT-078-api-kredi-kaydi.md) — API kredi kaydı
+- [DCT-079](../01-rekabet/DCT/sayfalar/DCT-079-api-mockup-olusturma.md) — API mockup oluşturma
+- [DCT-080](../01-rekabet/DCT/sayfalar/DCT-080-api-mockup-guncelleme.md) — API mockup güncelleme
+- [DCT-081](../01-rekabet/DCT/sayfalar/DCT-081-api-mockup-listeleme.md) — API mockup listeleme
+- [DCT-082](../01-rekabet/DCT/sayfalar/DCT-082-api-mockup-silme.md) — API mockup silme
+- [DCT-083](../01-rekabet/DCT/sayfalar/DCT-083-api-nesting-sablonlari.md) — API nesting şablonları
+- [DCT-084](../01-rekabet/DCT/sayfalar/DCT-084-api-yerlesim-verimlilikleri.md) — API yerleşim verimlilikleri
+- [DCT-085](../01-rekabet/DCT/sayfalar/DCT-085-api-yerlesim-uretme.md) — API yerleşim üretme
+- [DCT-086](../01-rekabet/DCT/sayfalar/DCT-086-api-model-nesnesi.md) — API model nesnesi
+- [DCT-087](../01-rekabet/DCT/sayfalar/DCT-087-api-varyant-baglantisi-nesnesi.md) — API varyant bağlantısı nesnesi
+- [DCT-088](../01-rekabet/DCT/sayfalar/DCT-088-api-degisken-nesnesi.md) — API değişken nesnesi
+- [DCT-089](../01-rekabet/DCT/sayfalar/DCT-089-api-grup-nesnesi.md) — API grup nesnesi
+- [DCT-090](../01-rekabet/DCT/sayfalar/DCT-090-api-grup-liste-nesnesi.md) — API grup liste nesnesi
+- [DCT-091](../01-rekabet/DCT/sayfalar/DCT-091-api-cizim-liste-nesnesi.md) — API çizim liste nesnesi
+- [DCT-092](../01-rekabet/DCT/sayfalar/DCT-092-api-cizim-nesnesi.md) — API çizim nesnesi
+- [DCT-093](../01-rekabet/DCT/sayfalar/DCT-093-api-kredi-nesnesi.md) — API kredi nesnesi
+- [DCT-094](../01-rekabet/DCT/sayfalar/DCT-094-api-mockup-nesnesi.md) — API mockup nesnesi
+- [DCT-095](../01-rekabet/DCT/sayfalar/DCT-095-api-mockup-liste-nesnesi.md) — API mockup liste nesnesi
+- [DCT-096](../01-rekabet/DCT/sayfalar/DCT-096-api-nesting-liste-nesnesi.md) — API nesting liste nesnesi
+- [DCT-097](../01-rekabet/DCT/sayfalar/DCT-097-api-nesting-sablon-nesnesi.md) — API nesting şablon nesnesi
+- [DCT-098](../01-rekabet/DCT/sayfalar/DCT-098-api-nesting-nesnesi.md) — API nesting nesnesi
+- [DCT-099](../01-rekabet/DCT/sayfalar/DCT-099-nesting-adim-adim.md) — Nesting adım adım
+- [DCT-100](../01-rekabet/DCT/sayfalar/DCT-100-mockup-olusturma-render-ve-paylasim.md) — Mockup oluşturma render ve paylaşım
+- [DCT-101](../01-rekabet/DCT/sayfalar/DCT-101-kesim-cizgisi-renk-rehberi.md) — Kesim çizgisi renk rehberi
+- [PD-048](../01-rekabet/PD/sayfalar/PD-048-developer-api-en.md) — Developer API EN
+- [PD-049](../01-rekabet/PD/sayfalar/PD-049-surum-haberleri-en.md) — Sürüm haberleri EN
+- [PD-050](../01-rekabet/PD/sayfalar/PD-050-abonelik-en.md) — Abonelik EN
+- [PD-051](../01-rekabet/PD/sayfalar/PD-051-teknik-rehberler-en.md) — Teknik rehberler EN
+- [PD-052](../01-rekabet/PD/sayfalar/PD-052-kutu-olcme-rehberi.md) — Kutu ölçme rehberi
+- [PD-053](../01-rekabet/PD/sayfalar/PD-053-katalog-en.md) — Katalog EN
+- [PD-054](../01-rekabet/PD/sayfalar/PD-054-mailer-ailesi.md) — Mailer ailesi
+- [PD-055](../01-rekabet/PD/sayfalar/PD-055-kilitli-taban-ailesi.md) — Kilitli taban ailesi
+- [PD-056](../01-rekabet/PD/sayfalar/PD-056-pizza-ailesi.md) — Pizza ailesi
+- [PD-057](../01-rekabet/PD/sayfalar/PD-057-ispanyolca-ana-sayfa.md) — İspanyolca ana sayfa
+- [PD-058](../01-rekabet/PD/sayfalar/PD-058-editor-turu-giris.md) — Editör turu giriş
+- [PD-059](../01-rekabet/PD/sayfalar/PD-059-ecma-a60-acik-ust-otomatik-dip.md) — ECMA A60 açık üst otomatik dip
+- [PD-060](../01-rekabet/PD/sayfalar/PD-060-ecma-a60-kod-alias.md) — ECMA A60 kod alias
+- [PD-061](../01-rekabet/PD/sayfalar/PD-061-ecma-a55-bagli-toz-kapagi.md) — ECMA A55 bağlı toz kapağı
+- [PD-062](../01-rekabet/PD/sayfalar/PD-062-format-rehberi-en.md) — Format rehberi EN
+- [PAC-056](../01-rekabet/PAC/sayfalar/PAC-056-harici-dieline-yukleme-beta.md) — Harici dieline yükleme beta
+- [PAC-057](../01-rekabet/PAC/sayfalar/PAC-057-harici-cizim-katlama-tanitimi.md) — Harici çizim katlama tanıtımı
+- [PAC-058](../01-rekabet/PAC/sayfalar/PAC-058-ai-urun-mockup.md) — AI ürün mockup
+- [PAC-059](../01-rekabet/PAC/sayfalar/PAC-059-ai-yapisal-ambalaj.md) — AI yapısal ambalaj
+- [PAC-060](../01-rekabet/PAC/sayfalar/PAC-060-3d-ambalaj-araci.md) — 3D ambalaj aracı
+- [PAC-061](../01-rekabet/PAC/sayfalar/PAC-061-ambalaj-tasarim-araci.md) — Ambalaj tasarım aracı
+- [PAC-062](../01-rekabet/PAC/sayfalar/PAC-062-3d-kutu-sablonlari.md) — 3D kutu şablonları
+- [PAC-063](../01-rekabet/PAC/sayfalar/PAC-063-surpriz-kutu-tasarimi.md) — Sürpriz kutu tasarımı
+- [PAC-064](../01-rekabet/PAC/sayfalar/PAC-064-3d-creator-arac-rotasi.md) — 3D creator araç rotası
+- [PAC-065](../01-rekabet/PAC/sayfalar/PAC-065-ai-kutu-ambalaj.md) — AI kutu ambalaj
+- [PAC-066](../01-rekabet/PAC/sayfalar/PAC-066-ai-elektronik-ambalaj.md) — AI elektronik ambalaj
+- [PAC-067](../01-rekabet/PAC/sayfalar/PAC-067-ai-seker-ambalaj.md) — AI şeker ambalaj
+- [PAC-068](../01-rekabet/PAC/sayfalar/PAC-068-ai-icecek-ambalaj.md) — AI içecek ambalaj
+- [PAC-069](../01-rekabet/PAC/sayfalar/PAC-069-ai-cilt-bakimi-ambalaj.md) — AI cilt bakımı ambalaj
+- [PAC-070](../01-rekabet/PAC/sayfalar/PAC-070-urun-teshir-mockup.md) — Ürün teşhir mockup
+- [PAC-071](../01-rekabet/PAC/sayfalar/PAC-071-teshir-standi-mockup.md) — Teşhir standı mockup
+- [PAC-072](../01-rekabet/PAC/sayfalar/PAC-072-oluklu-ambalaj.md) — Oluklu ambalaj
+- [PAC-073](../01-rekabet/PAC/sayfalar/PAC-073-ucgen-kutu-mockup.md) — Üçgen kutu mockup
+- [PAC-074](../01-rekabet/PAC/sayfalar/PAC-074-mr-mockup-kaynak-sayfasi.md) — Mr Mockup kaynak sayfası
+- [PAC-075](../01-rekabet/PAC/sayfalar/PAC-075-bendito-mockup-sayfasi.md) — Bendito mockup sayfası
+- [PAC-076](../01-rekabet/PAC/sayfalar/PAC-076-pacdora-plugin-gelistirici-dokumani.md) — Pacdora plugin geliştirici dokümanı
+- [DCT-102](../01-rekabet/DCT/sayfalar/DCT-102-artwork-baslangic-cizimi.md) — Artwork başlangıç çizimi
+- [DCT-103](../01-rekabet/DCT/sayfalar/DCT-103-dxf-ile-artwork-hazirlama.md) — DXF ile artwork hazırlama
+- [DCT-104](../01-rekabet/DCT/sayfalar/DCT-104-pdf-ile-artwork-hazirlama.md) — PDF ile artwork hazırlama
+- [DCT-105](../01-rekabet/DCT/sayfalar/DCT-105-google-sheets-olcu-api-rehberi.md) — Google Sheets ölçü API rehberi
+- [DCT-106](../01-rekabet/DCT/sayfalar/DCT-106-fiyat-icin-duz-cizim-olcusu.md) — Fiyat için düz çizim ölçüsü
+- [DCT-107](../01-rekabet/DCT/sayfalar/DCT-107-illustrator-panel-is-akisi.md) — Illustrator panel iş akışı
+- [DCT-108](../01-rekabet/DCT/sayfalar/DCT-108-api-ile-sablon-kesfi.md) — API ile şablon keşfi
+- [DCT-109](../01-rekabet/DCT/sayfalar/DCT-109-api-ile-cizim-ve-mockup-olusturma.md) — API ile çizim ve mockup oluşturma
+- [DCT-110](../01-rekabet/DCT/sayfalar/DCT-110-dxf-illustrator-import-rehberi.md) — DXF Illustrator import rehberi
+- [PAC-077](../01-rekabet/PAC/sayfalar/PAC-077-render-teknolojisi-aciklamasi.md) — Render teknolojisi açıklaması
+- [PAC-078](../01-rekabet/PAC/sayfalar/PAC-078-qr-kod-uretici-tanitimi.md) — QR kod üretici tanıtımı
+- [PAC-079](../01-rekabet/PAC/sayfalar/PAC-079-upc-a-barkod-uretici.md) — UPC-A barkod üretici

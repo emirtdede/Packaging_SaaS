@@ -1,0 +1,5 @@
+# V2 görev sırası ve Antigravity yönergesi
+
+F00 ilk görev olarak kalır. F22/F23, F06/F07 sonrasında erken uygulanabilir; F23 içindeki public family P1, industry P2. F24, F09 temel hak sistemi ve F16 API tamamlandıktan sonra; F25/F26 import P2; F27 AI/scene P2. Mevcut F17 beta gate, bu yeni P2 modülleri için otomatik onay sayılmaz. Her yeni modül ayrı feature flag ve release gate ister. V2 yeni görevlerin bağımlılık grafiği `backlog.json` içinde, listedeki sıra tek başına sprint planı değildir.
+
+Antigravity başlangıç mesajına ek: `09-v2/karar-ve-celiskiler.md` ve ilgili V2 mimari eklerini oku. Önce mevcut F00 planını koru. Her PR için gereksinim ID, route ID, test ID ve test logu yaz. Rakip iddiasını canlı test olarak sunma. Model geometrisi, parser, render veya ödeme hazır değilse feature flag kapalı tut. Her görevde actual test command + exit code + output; başarısız testi gizleme. 8K ve import gibi maliyetli modüller için benchmark ve budget gate. Kullanıcının belirttiği Gemini model/plan adı doğrulanmadı; modelden bağımsız görev dosyaları kullan.

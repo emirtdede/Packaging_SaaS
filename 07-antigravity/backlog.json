@@ -1,0 +1,456 @@
+[
+  {
+    "id": "F00",
+    "phase": "P0",
+    "title": "Repo ve CI temeli",
+    "dependsOn": [],
+    "scope": "Workspace, web/api/worker iskeleti, contracts, env.example, lint/typecheck/test CI, local compose.",
+    "gate": "G0",
+    "tests": [
+      "T-040"
+    ]
+  },
+  {
+    "id": "F01",
+    "phase": "P0",
+    "title": "Tasarım sistemi + public shell",
+    "dependsOn": [
+      "F00"
+    ],
+    "scope": "Tokenlar, accessible UI, public nav/footer, home, error pages, locale and responsive.",
+    "gate": "G0",
+    "tests": [
+      "T-032",
+      "T-033",
+      "T-034",
+      "T-035"
+    ]
+  },
+  {
+    "id": "F02",
+    "phase": "P0",
+    "title": "Kimlik ve tenant",
+    "dependsOn": [
+      "F00"
+    ],
+    "scope": "Auth provider, session, signup/verify/reset, workspace/membership, role guard, CSRF, auth E2E.",
+    "gate": "G0",
+    "tests": [
+      "T-018",
+      "T-020",
+      "T-021"
+    ]
+  },
+  {
+    "id": "F03",
+    "phase": "P0",
+    "title": "Geometri sözleşmeleri",
+    "dependsOn": [
+      "F00"
+    ],
+    "scope": "Types/schema, units, constraints, path primitives, stable serialization and hash; independent educational fixture.",
+    "gate": "G1",
+    "tests": [
+      "T-001",
+      "T-002",
+      "T-003",
+      "T-004"
+    ]
+  },
+  {
+    "id": "F04",
+    "phase": "P0",
+    "title": "İlk bağımsız model ve QA",
+    "dependsOn": [
+      "F03"
+    ],
+    "scope": "One original demo model; then RSC-like, tuck and tray only with rights/QA. Parameter validation, layers, material version.",
+    "gate": "G1",
+    "tests": [
+      "T-003",
+      "T-005",
+      "T-006",
+      "T-036"
+    ]
+  },
+  {
+    "id": "F05",
+    "phase": "P0",
+    "title": "Katalog & arama",
+    "dependsOn": [
+      "F01",
+      "F04"
+    ],
+    "scope": "Template listing, categories/details, normalized code search, metadata and thumbnails; no fake catalog.",
+    "gate": "G0",
+    "tests": [
+      "T-034",
+      "T-035"
+    ]
+  },
+  {
+    "id": "F06",
+    "phase": "P0",
+    "title": "2D editör vertical slice",
+    "dependsOn": [
+      "F02",
+      "F04",
+      "F05"
+    ],
+    "scope": "Anonymous demo, schema fields, worker, viewport, zoom, layers, measure, invalid state.",
+    "gate": "G1",
+    "tests": [
+      "T-004",
+      "T-012",
+      "T-032"
+    ]
+  },
+  {
+    "id": "F07",
+    "phase": "P0",
+    "title": "Projeler ve revision",
+    "dependsOn": [
+      "F02",
+      "F06"
+    ],
+    "scope": "CRUD, local draft transfer, autosave, ETag, history, assets metadata; immutable snapshots.",
+    "gate": "G1",
+    "tests": [
+      "T-005",
+      "T-013",
+      "T-014",
+      "T-018"
+    ]
+  },
+  {
+    "id": "F08",
+    "phase": "P0",
+    "title": "Teknik export",
+    "dependsOn": [
+      "F07"
+    ],
+    "scope": "SVG/DXF/PDF writers, preflight, jobs/outbox, manifest, independent parser and test CAD process.",
+    "gate": "G2",
+    "tests": [
+      "T-010",
+      "T-011",
+      "T-015",
+      "T-016",
+      "T-017"
+    ]
+  },
+  {
+    "id": "F09",
+    "phase": "P0",
+    "title": "SaaS billing ve haklar",
+    "dependsOn": [
+      "F02",
+      "F08"
+    ],
+    "scope": "Provider sandbox, plans config, entitlements, checkout, webhooks, ledger, quotas.",
+    "gate": "G3",
+    "tests": [
+      "T-015",
+      "T-022",
+      "T-023",
+      "T-024"
+    ]
+  },
+  {
+    "id": "F10",
+    "phase": "P1",
+    "title": "Katalog admin ve yayın",
+    "dependsOn": [
+      "F04",
+      "F02"
+    ],
+    "scope": "Authoring, QA/rights gate, review, immutable publication, indexing and audit.",
+    "gate": "G2",
+    "tests": [
+      "T-005",
+      "T-036"
+    ]
+  },
+  {
+    "id": "F11",
+    "phase": "P1",
+    "title": "3D fold motoru",
+    "dependsOn": [
+      "F06",
+      "F07"
+    ],
+    "scope": "Panel graph, transforms, mesh, fold timeline, collisions, 2D/3D sync.",
+    "gate": "G4",
+    "tests": [
+      "T-007",
+      "T-008",
+      "T-009",
+      "T-029"
+    ]
+  },
+  {
+    "id": "F12",
+    "phase": "P1",
+    "title": "Artwork ve mockup",
+    "dependsOn": [
+      "F11"
+    ],
+    "scope": "Secure upload, artwork transforms, UV, PBR, camera, visual assets, inside/outside, 2K/4K rendering.",
+    "gate": "G4",
+    "tests": [
+      "T-007",
+      "T-019",
+      "T-029",
+      "T-030"
+    ]
+  },
+  {
+    "id": "F13",
+    "phase": "P1",
+    "title": "Paylaşım ve müşteri onayı",
+    "dependsOn": [
+      "F12",
+      "F09"
+    ],
+    "scope": "Revision links, expiry, revoke, view-only permissions, asset authorization.",
+    "gate": "G3",
+    "tests": [
+      "T-018",
+      "T-031"
+    ]
+  },
+  {
+    "id": "F14",
+    "phase": "P1",
+    "title": "Nesting",
+    "dependsOn": [
+      "F08"
+    ],
+    "scope": "Baseline and polygon validation, sheet/grain/gap, candidates, time budget, export.",
+    "gate": "G2",
+    "tests": [
+      "T-025",
+      "T-026"
+    ]
+  },
+  {
+    "id": "F15",
+    "phase": "P1",
+    "title": "Üretim maliyeti",
+    "dependsOn": [
+      "F14"
+    ],
+    "scope": "Versioned materials/lines, Decimal cost, missing-price warning, quote snapshot.",
+    "gate": "G2",
+    "tests": [
+      "T-027",
+      "T-028"
+    ]
+  },
+  {
+    "id": "F16",
+    "phase": "P1",
+    "title": "Developer API",
+    "dependsOn": [
+      "F08",
+      "F09"
+    ],
+    "scope": "Scoped keys, catalogue/schema/geometry/dimensions/jobs endpoints, OpenAPI, usage and docs.",
+    "gate": "G3",
+    "tests": [
+      "T-004",
+      "T-018",
+      "T-024"
+    ]
+  },
+  {
+    "id": "F17",
+    "phase": "P1",
+    "title": "Hardening ve beta",
+    "dependsOn": [
+      "F10",
+      "F12",
+      "F13",
+      "F15",
+      "F16"
+    ],
+    "scope": "End-to-end flows, QA gate, accessibility, performance, backups, support, incident response.",
+    "gate": "G5",
+    "tests": [
+      "T-032",
+      "T-033",
+      "T-037",
+      "T-038",
+      "T-040"
+    ]
+  },
+  {
+    "id": "F18",
+    "phase": "P2",
+    "title": "Sahne ve ileri render",
+    "dependsOn": [
+      "F12",
+      "F17"
+    ],
+    "scope": "Scene graph, asset-backed mockups, 8K/video/GLB only tested, render budgets.",
+    "gate": "G4",
+    "tests": [
+      "T-029",
+      "T-030"
+    ]
+  },
+  {
+    "id": "F19",
+    "phase": "P2",
+    "title": "AI ve araçlar",
+    "dependsOn": [
+      "F12",
+      "F09",
+      "F17"
+    ],
+    "scope": "AI background/design provider adapter, consent/moderation, private assets; QR/barcode, own fixtures.",
+    "gate": "G3",
+    "tests": [
+      "T-039",
+      "T-024"
+    ]
+  },
+  {
+    "id": "F20",
+    "phase": "P2",
+    "title": "Ekip, entegrasyon, embed",
+    "dependsOn": [
+      "F13",
+      "F16",
+      "F17"
+    ],
+    "scope": "Team invites, Illustrator integration prototype, secure embed and signed webhooks.",
+    "gate": "G3",
+    "tests": [
+      "T-018",
+      "T-031"
+    ]
+  },
+  {
+    "id": "F21",
+    "phase": "P3",
+    "title": "Genişletme",
+    "dependsOn": [
+      "F18",
+      "F19",
+      "F20"
+    ],
+    "scope": "AI video/logo, model families, enterprise needs; expand only after proof.",
+    "gate": "G5",
+    "tests": [
+      "T-030",
+      "T-036",
+      "T-039"
+    ]
+  },
+  {
+    "id": "F22",
+    "phase": "P0",
+    "title": "Varyant ve teknik ölçüm",
+    "dependsOn": [
+      "F06",
+      "F07"
+    ],
+    "scope": "Typed schema, variant mapping, snapping, measurements and stale annotation handling.",
+    "gate": "G1",
+    "tests": [
+      "T-041",
+      "T-042",
+      "T-043"
+    ]
+  },
+  {
+    "id": "F23",
+    "phase": "P0",
+    "title": "Katalog keşif ve onboarding",
+    "dependsOn": [
+      "F05",
+      "F06"
+    ],
+    "scope": "Family/industry facets, code aliases, compact/large, five-step tour, locale/RTL regression. New family public content P1.",
+    "gate": "G0",
+    "tests": [
+      "T-044",
+      "T-045",
+      "T-054"
+    ]
+  },
+  {
+    "id": "F24",
+    "phase": "P1",
+    "title": "Kota ve API policy hardening",
+    "dependsOn": [
+      "F09",
+      "F16"
+    ],
+    "scope": "Ledger reservations, idempotency, API limits, licensing and visibility, usage UI. F09 core policy in P0.",
+    "gate": "G3",
+    "tests": [
+      "T-055",
+      "T-056",
+      "T-057",
+      "T-058",
+      "T-059"
+    ]
+  },
+  {
+    "id": "F25",
+    "phase": "P2",
+    "title": "Harici çizim güvenli parser",
+    "dependsOn": [
+      "F03",
+      "F08",
+      "F17"
+    ],
+    "scope": "SVG/DXF sandbox, units, semantic mapping, planar topology report; no 3D yet.",
+    "gate": "G2",
+    "tests": [
+      "T-046",
+      "T-047",
+      "T-048",
+      "T-049",
+      "T-050"
+    ]
+  },
+  {
+    "id": "F26",
+    "phase": "P2",
+    "title": "Harici çizim katlama wizard",
+    "dependsOn": [
+      "F25",
+      "F11",
+      "F12",
+      "F24"
+    ],
+    "scope": "Root/hinge setup, imported revision, preview-only, mapping and review routes.",
+    "gate": "G4",
+    "tests": [
+      "T-051",
+      "T-052",
+      "T-053",
+      "T-060"
+    ]
+  },
+  {
+    "id": "F27",
+    "phase": "P2",
+    "title": "AI brief ve capability registry",
+    "dependsOn": [
+      "F19",
+      "F18",
+      "F24"
+    ],
+    "scope": "AI selects validated catalog, separate mesh capabilities, curated SEO registry, private-by-default.",
+    "gate": "G4",
+    "tests": [
+      "T-061",
+      "T-062",
+      "T-063"
+    ]
+  }
+]

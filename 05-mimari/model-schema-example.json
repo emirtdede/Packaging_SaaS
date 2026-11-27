@@ -1,0 +1,60 @@
+{
+  "id": "educational-rectangle-v1",
+  "version": 1,
+  "standardReference": null,
+  "productionStatus": "EXPERIMENTAL",
+  "provenance": {
+    "type": "independent-educational",
+    "license": "project-owned-example"
+  },
+  "unit": "mm",
+  "parameters": [
+    {
+      "id": "length",
+      "type": "number",
+      "min": 10,
+      "max": 1000,
+      "default": 100,
+      "step": 0.1
+    },
+    {
+      "id": "width",
+      "type": "number",
+      "min": 10,
+      "max": 1000,
+      "default": 50,
+      "step": 0.1
+    },
+    {
+      "id": "holeSize",
+      "type": "number",
+      "min": 0,
+      "max": 9,
+      "default": 0,
+      "step": 0.1
+    }
+  ],
+  "capabilities": {
+    "2d": true,
+    "fold3d": false,
+    "productionExport": false
+  },
+  "constraints": [
+    "holeSize < min(length,width)"
+  ],
+  "fixture": {
+    "parameters": {
+      "length": 100,
+      "width": 50,
+      "holeSize": 0
+    },
+    "expected": {
+      "bboxMm": [
+        100,
+        50
+      ],
+      "areaMm2": 5000,
+      "cutLengthMm": 300
+    }
+  }
+}

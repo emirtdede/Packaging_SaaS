@@ -1,0 +1,19 @@
+# PAC-048 — Kâğıt çanta bıçak izi
+
+- Kaynak: https://www.pacdora.com/dielines/paper-bag-dielines
+- İnceleme: 26 Kasım 2026; web aracının sunduğu indekslenmiş/kısmen güncel HTML metni ve bağlantılar.
+- Durum: **PUBLIC**; PUBLIC herkese açık içeriğin bulunması, canlı UI testinin yapıldığı anlamına gelmez. SHELL yalnızca kabuk; REDIRECT anonim yönlendirme.
+- Tür: category
+
+## İçerik ve kullanıcı amacı
+Kâğıt çanta kategorisi; körük ve taban ile ilişkili ölçüye uyarlanan şablonlar.
+
+## Gözlemlenebilir bilgi mimarisi
+Kategori başlığı, şablon seçme CTA, adımlar ve avantajlar; dinamik model listesi eksiksiz alınamadı.
+
+## Ekran tasarımı ve davranış sınırı
+Aynı katalog/landing şablonunun farklı veriyle açılması beklenir. Başlık, ilgili içerik ve model erişimi görünür; responsive ve alt model derinliği belirsiz.
+Renk kodları, font dosyaları, gerçek spacing, CSS breakpoint, animasyon eğrisi, klavye davranışı ve piksel koordinatları ölçülmedi. Bunlar tahminle doldurulmadı. Verilen bölüm sırası, erişilebilir metnin sırasına ve bağlantılarına dayanır; görsel yerleşim iddiası değildir.
+
+## Kendi ürünümüze aktarılacak yaklaşım
+Kategori rotasını ortak bileşen ve veriyle üret; her kategori için özgün açıklama ve gerçek model listesi kullan.

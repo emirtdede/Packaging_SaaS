@@ -1,0 +1,138 @@
+# Önerilen sayfa haritası V2
+
+Dinamik rota aileleri, alias/locale değil bağımsız UI spesifikasyonları.
+
+- [PG-001 Ana sayfa](public/PG-001-ana-sayfa.md) — `/` · P0
+- [PG-002 Şablon kataloğu](public/PG-002-sablon-katalogu.md) — `/templates` · P0
+- [PG-003 Şablon kategorisi](public/PG-003-sablon-kategorisi.md) — `/templates/[category]` · P0
+- [PG-004 Şablon detay](public/PG-004-sablon-detay.md) — `/templates/[category]/[slug]` · P0
+- [PG-005 Küresel arama](public/PG-005-kuresel-arama.md) — `/search` · P0
+- [PG-006 Fiyatlandırma](public/PG-006-fiyatlandirma.md) — `/pricing` · P0
+- [PG-007 Hakkımızda](public/PG-007-hakkimizda.md) — `/about` · P0
+- [PG-008 İletişim](public/PG-008-iletisim.md) — `/contact` · P0
+- [PG-009 Yardım merkezi](public/PG-009-yardim-merkezi.md) — `/help` · P0
+- [PG-010 Yardım konusu](public/PG-010-yardim-konusu.md) — `/help/[topic]` · P0
+- [PG-011 Yardım makalesi](public/PG-011-yardim-makalesi.md) — `/help/[topic]/[slug]` · P0
+- [PG-012 Blog](public/PG-012-blog.md) — `/blog` · P0
+- [PG-013 Blog yazısı](public/PG-013-blog-yazisi.md) — `/blog/[slug]` · P0
+- [PG-014 Teknik rehberler](public/PG-014-teknik-rehberler.md) — `/guides` · P0
+- [PG-015 Teknik rehber](public/PG-015-teknik-rehber.md) — `/guides/[slug]` · P0
+- [PG-016 Sürüm notları](public/PG-016-surum-notlari.md) — `/changelog` · P0
+- [PG-017 Sürüm detay](public/PG-017-surum-detay.md) — `/changelog/[slug]` · P0
+- [PG-018 Hukuki doküman](public/PG-018-hukuki-dokuman.md) — `/legal/[document]` · P0
+- [PG-019 Bulunamadı](public/PG-019-bulunamadi.md) — `/404` · P0
+- [PG-020 Bakım / servis kesintisi](public/PG-020-bakim-servis-kesintisi.md) — `/503` · P0
+- [PG-021 Giriş](auth/PG-021-giris.md) — `/sign-in` · P0
+- [PG-022 Kayıt](auth/PG-022-kayit.md) — `/sign-up` · P0
+- [PG-023 E-posta doğrulama](auth/PG-023-e-posta-dogrulama.md) — `/verify-email` · P0
+- [PG-024 Parola unutuldu](auth/PG-024-parola-unutuldu.md) — `/forgot-password` · P0
+- [PG-025 Yeni parola](auth/PG-025-yeni-parola.md) — `/reset-password` · P0
+- [PG-026 OAuth callback](auth/PG-026-oauth-callback.md) — `/auth/callback` · P0
+- [PG-027 İki faktör doğrulama](auth/PG-027-iki-faktor-dogrulama.md) — `/mfa` · P0
+- [PG-028 Davet kabul](auth/PG-028-davet-kabul.md) — `/invite/[token]` · P0
+- [PG-029 Çalışma alanı](workspace/PG-029-calisma-alani.md) — `/app` · P0
+- [PG-030 Projeler](workspace/PG-030-projeler.md) — `/app/projects` · P0
+- [PG-031 Yeni proje](workspace/PG-031-yeni-proje.md) — `/app/projects/new` · P0
+- [PG-032 Proje özet](workspace/PG-032-proje-ozet.md) — `/app/projects/[id]` · P0
+- [PG-033 Proje sürümleri](workspace/PG-033-proje-surumleri.md) — `/app/projects/[id]/history` · P0
+- [PG-034 Favoriler](workspace/PG-034-favoriler.md) — `/app/favorites` · P0
+- [PG-035 Varlık kütüphanesi](workspace/PG-035-varlik-kutuphanesi.md) — `/app/assets` · P0
+- [PG-036 Çıktılar](workspace/PG-036-ciktilar.md) — `/app/exports` · P0
+- [PG-037 Profil](workspace/PG-037-profil.md) — `/app/settings/profile` · P0
+- [PG-038 Güvenlik](workspace/PG-038-guvenlik.md) — `/app/settings/security` · P0
+- [PG-039 Veri ve gizlilik](workspace/PG-039-veri-ve-gizlilik.md) — `/app/settings/privacy` · P0
+- [PG-040 Abonelik](workspace/PG-040-abonelik.md) — `/app/settings/billing` · P0
+- [PG-041 Ödeme başlangıcı](workspace/PG-041-odeme-baslangici.md) — `/checkout` · P0
+- [PG-042 Ödeme sonucu](workspace/PG-042-odeme-sonucu.md) — `/checkout/result` · P0
+- [PG-043 Anonim demo](editor/PG-043-anonim-demo.md) — `/editor/demo` · P0
+- [PG-044 Yapısal editör](editor/PG-044-yapisal-editor.md) — `/editor/[id]` · P0
+- [PG-045 Teknik dışa aktarma](editor/PG-045-teknik-disa-aktarma.md) — `/editor/[id]/export` · P0
+- [PG-046 3D katlama](editor/PG-046-3d-katlama.md) — `/editor/[id]/fold` · P1
+- [PG-047 Artwork editörü](editor/PG-047-artwork-editoru.md) — `/editor/[id]/artwork` · P1
+- [PG-048 Mockup editörü](editor/PG-048-mockup-editoru.md) — `/editor/[id]/mockup` · P1
+- [PG-049 Levha yerleştirme](editor/PG-049-levha-yerlestirme.md) — `/editor/[id]/nesting` · P1
+- [PG-050 Üretim maliyeti](editor/PG-050-uretim-maliyeti.md) — `/editor/[id]/cost` · P1
+- [PG-051 Paylaşım ayarları](editor/PG-051-paylasim-ayarlari.md) — `/editor/[id]/share` · P1
+- [PG-052 Paylaşılan önizleme](editor/PG-052-paylasilan-onizleme.md) — `/share/[token]` · P1
+- [PG-053 Mockup kataloğu](mockup/PG-053-mockup-katalogu.md) — `/mockups` · P1
+- [PG-054 Mockup kategorisi](mockup/PG-054-mockup-kategorisi.md) — `/mockups/[category]` · P1
+- [PG-055 Mockup model detay](mockup/PG-055-mockup-model-detay.md) — `/mockups/[category]/[slug]` · P1
+- [PG-056 Araçlar dizini](mockup/PG-056-araclar-dizini.md) — `/tools` · P1
+- [PG-057 Araç tanıtım sayfası](mockup/PG-057-arac-tanitim-sayfasi.md) — `/tools/[slug]` · P1
+- [PG-058 Geliştirici giriş](mockup/PG-058-gelistirici-giris.md) — `/developers` · P1
+- [PG-059 API dokümantasyonu](mockup/PG-059-api-dokumantasyonu.md) — `/developers/docs/[...path]` · P1
+- [PG-060 API anahtarları](mockup/PG-060-api-anahtarlari.md) — `/app/developers/keys` · P1
+- [PG-061 API kullanımı](mockup/PG-061-api-kullanimi.md) — `/app/developers/usage` · P1
+- [PG-062 Malzeme profilleri](mockup/PG-062-malzeme-profilleri.md) — `/app/production/materials` · P1
+- [PG-063 Üretim hatları](mockup/PG-063-uretim-hatlari.md) — `/app/production/lines` · P1
+- [PG-064 Teklifler](mockup/PG-064-teklifler.md) — `/app/production/quotes` · P1
+- [PG-065 Teklif detay](mockup/PG-065-teklif-detay.md) — `/app/production/quotes/[id]` · P1
+- [PG-066 Sahneler](advanced/PG-066-sahneler.md) — `/app/scenes` · P2
+- [PG-067 3D sahne stüdyosu](advanced/PG-067-3d-sahne-studyosu.md) — `/scene/[id]` · P2
+- [PG-068 Render işi detay](advanced/PG-068-render-isi-detay.md) — `/render/[id]` · P2
+- [PG-069 AI tasarım stüdyosu](advanced/PG-069-ai-tasarim-studyosu.md) — `/ai/design` · P2
+- [PG-070 AI arka plan](advanced/PG-070-ai-arka-plan.md) — `/ai/background` · P2
+- [PG-071 Barkod oluşturucu](advanced/PG-071-barkod-olusturucu.md) — `/tools/barcode` · P2
+- [PG-072 QR oluşturucu](advanced/PG-072-qr-olusturucu.md) — `/tools/qr` · P2
+- [PG-073 Illustrator entegrasyonu](advanced/PG-073-illustrator-entegrasyonu.md) — `/integrations/illustrator` · P2
+- [PG-074 Ekip üyeleri](advanced/PG-074-ekip-uyeleri.md) — `/app/settings/team` · P2
+- [PG-075 Workspace ayarları](advanced/PG-075-workspace-ayarlari.md) — `/app/settings/workspace` · P2
+- [PG-076 Webhook yönetimi](advanced/PG-076-webhook-yonetimi.md) — `/app/settings/webhooks` · P2
+- [PG-077 Kurumsal ürün](advanced/PG-077-kurumsal-urun.md) — `/enterprise` · P2
+- [PG-078 Yönetim paneli](admin/PG-078-yonetim-paneli.md) — `/admin` · P1
+- [PG-079 Şablon yönetimi](admin/PG-079-sablon-yonetimi.md) — `/admin/templates` · P1
+- [PG-080 Model authoring ve QA](admin/PG-080-model-authoring-ve-qa.md) — `/admin/templates/[id]` · P1
+- [PG-081 Varlık yönetimi](admin/PG-081-varlik-yonetimi.md) — `/admin/assets` · P1
+- [PG-082 Kullanıcı yönetimi](admin/PG-082-kullanici-yonetimi.md) — `/admin/users` · P1
+- [PG-083 İş kuyruğu](admin/PG-083-is-kuyrugu.md) — `/admin/jobs` · P1
+- [PG-084 Faturalama izleme](admin/PG-084-faturalama-izleme.md) — `/admin/billing` · P1
+- [PG-085 İçerik yönetimi](admin/PG-085-icerik-yonetimi.md) — `/admin/content` · P1
+- [PG-086 Denetim kayıtları](admin/PG-086-denetim-kayitlari.md) — `/admin/audit` · P1
+- [PG-087 Kullanım koşulları](public/PG-087-kullanim-kosullari.md) — `/legal/terms` · P0
+- [PG-088 Gizlilik](public/PG-088-gizlilik.md) — `/legal/privacy` · P0
+- [PG-089 Çerez politikası](public/PG-089-cerez-politikasi.md) — `/legal/cookies` · P0
+- [PG-090 İade ve iptal](public/PG-090-iade-ve-iptal.md) — `/legal/refunds` · P0
+- [PG-091 İçerik lisansı](public/PG-091-icerik-lisansi.md) — `/legal/license` · P0
+- [PG-092 Ön bilgilendirme](public/PG-092-on-bilgilendirme.md) — `/legal/pre-information` · P0
+- [PG-093 FEFCO](public/PG-093-fefco.md) — `/templates/fefco` · P0
+- [PG-094 ECMA](public/PG-094-ecma.md) — `/templates/ecma` · P0
+- [PG-095 Sert kutular](public/PG-095-sert-kutular.md) — `/templates/rigid-box` · P0
+- [PG-096 Kâğıt çantalar](public/PG-096-kagit-cantalar.md) — `/templates/bags` · P0
+- [PG-097 Özgün yapılar](public/PG-097-ozgun-yapilar.md) — `/templates/originals` · P0
+- [PG-098 Bıçak izi oluşturucu](public/PG-098-bicak-izi-olusturucu.md) — `/tools/dieline-generator` · P0
+- [PG-099 Mockup oluşturucu](public/PG-099-mockup-olusturucu.md) — `/tools/mockup-generator` · P1
+- [PG-100 3D katlama](public/PG-100-3d-katlama.md) — `/tools/folding-preview` · P1
+- [PG-101 Nesting](public/PG-101-nesting.md) — `/tools/nesting` · P1
+- [PG-102 Maliyet hesaplayıcı](public/PG-102-maliyet-hesaplayici.md) — `/tools/cost-calculator` · P1
+- [PG-103 AI arka plan](public/PG-103-ai-arka-plan.md) — `/tools/ai-background-generator` · P2
+- [PG-104 Ölçü API](public/PG-104-olcu-api.md) — `/tools/dimensions-api` · P1
+- [PG-105 AI video](advanced/PG-105-ai-video.md) — `/ai/video` · P3
+- [PG-106 AI logo taslağı](advanced/PG-106-ai-logo-taslagi.md) — `/ai/logo` · P3
+- [PG-107 AI görsel oluşturucu](advanced/PG-107-ai-gorsel-olusturucu.md) — `/ai/create` · P3
+- [PG-108 Marka kütüphanesi](advanced/PG-108-marka-kutuphanesi.md) — `/app/brand-kit` · P3
+- [PG-109 Gömülebilir 3D görünüm](advanced/PG-109-gomulebilir-3d-gorunum.md) — `/embed/[token]` · P3
+- [PG-110 Bildirim tercihleri](workspace/PG-110-bildirim-tercihleri.md) — `/app/settings/notifications` · P1
+- [PG-111 Destek talepleri](workspace/PG-111-destek-talepleri.md) — `/app/support` · P1
+- [PG-112 Faturalar](workspace/PG-112-faturalar.md) — `/app/settings/billing/invoices` · P1
+- [PG-113 Kutular](mockup/PG-113-kutular.md) — `/mockups/boxes` · P1
+- [PG-114 Şişeler](mockup/PG-114-siseler.md) — `/mockups/bottles` · P1
+- [PG-115 Poşetler](mockup/PG-115-posetler.md) — `/mockups/pouches` · P1
+- [PG-116 Teneke ve kavanoz](mockup/PG-116-teneke-ve-kavanoz.md) — `/mockups/cans` · P2
+- [PG-117 Tüpler](mockup/PG-117-tupler.md) — `/mockups/tubes` · P2
+- [PG-118 Çantalar](mockup/PG-118-cantalar.md) — `/mockups/bags` · P1
+- [PG-119 Kitaplar](mockup/PG-119-kitaplar.md) — `/mockups/books` · P2
+- [PG-120 Tekstil](mockup/PG-120-tekstil.md) — `/mockups/apparel` · P2
+- [PG-121 Gıda ambalajı](mockup/PG-121-gida-ambalaji.md) — `/mockups/food` · P1
+- [PG-122 Cihazlar](mockup/PG-122-cihazlar.md) — `/mockups/devices` · P2
+- [PG-123 İçe aktarılan çizimler](app/PG-123-ice-aktarilan-cizimler.md) — `/app/imports` · P2
+- [PG-124 Teknik çizim yükleme](app/PG-124-teknik-cizim-yukleme.md) — `/app/imports/new` · P2
+- [PG-125 Birim ve ölçek doğrulama](app/PG-125-birim-ve-olcek-dogrulama.md) — `/app/imports/[id]/units` · P2
+- [PG-126 Kesim kırım eşleştirme](app/PG-126-kesim-kirim-eslestirme.md) — `/app/imports/[id]/layers` · P2
+- [PG-127 Topoloji ve onarım inceleme](app/PG-127-topoloji-ve-onarim-inceleme.md) — `/app/imports/[id]/topology` · P2
+- [PG-128 Harici çizim katlama ve kayıt](app/PG-128-harici-cizim-katlama-ve-kayit.md) — `/app/imports/[id]/fold` · P2
+- [PG-129 Yapı ailesi keşfi](public/PG-129-yapi-ailesi-kesfi.md) — `/families/[slug]` · P1
+- [PG-130 Sektör kullanım sayfası](public/PG-130-sektor-kullanim-sayfasi.md) — `/industries/[slug]` · P2
+- [PG-131 Harici çizimden 3D tanıtım](public/PG-131-harici-cizimden-3d-tanitim.md) — `/tools/dieline-to-3d` · P2
+- [PG-132 Teknik ölçü kayıtları](editor/PG-132-teknik-olcu-kayitlari.md) — `/editor/[id]/measurements` · P1
+- [PG-133 Hak ve kullanım dökümü](app/PG-133-hak-ve-kullanim-dokumu.md) — `/app/settings/billing/usage` · P1
+- [PG-134 AI yapı öneri stüdyosu](ai/PG-134-ai-yapi-oneri-studyosu.md) — `/ai/structural` · P2
